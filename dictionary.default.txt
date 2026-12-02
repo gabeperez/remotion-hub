@@ -1,0 +1,29 @@
+# Words the proofreader accepts out of the box (one per line, case-insensitive).
+# Your own additions go in dictionary.txt (from the Proof tab, or edit by hand).
+Remotion
+Claude
+ChatGPT
+TestFlight
+# Day and month abbreviations
+Mon
+Tue
+Tues
+Wed
+Thu
+Thur
+Thurs
+Fri
+Sat
+Sun
+Jan
+Feb
+Mar
+Apr
+Jun
+Jul
+Aug
+Sep
+Sept
+Oct
+Nov
+Dec

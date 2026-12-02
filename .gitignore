@@ -1,0 +1,9 @@
+.data/
+node_modules/
+.DS_Store
+# Your own config, made by the installer (see projects.example.json).
+projects.json
+# Words you add from the Proof tab (dictionary.default.txt ships with the repo).
+dictionary.txt
+# Old hand-made login service; the installer writes its own.
+scripts/com.gabe.remotion-hub.plist
